@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "source": "korabli-multi-source",
-  "syncedAt": "2026-11-28T12:05:15.207Z",
+  "syncedAt": "2026-11-29T12:18:21.866Z",
   "rangeStart": "2024-08-16T18:05:27.281Z",
-  "rangeEnd": "2026-11-28T12:05:15.207Z",
+  "rangeEnd": "2026-11-29T12:18:21.866Z",
   "announcements": [
     {
       "id": "693",
@@ -2128,7 +2128,7 @@
       "title": "Обновление 26.9. Сюрпризы на день рождения",
       "publishedAt": "2026-09-01T09:00:00.000Z",
       "sourceKind": "portal",
-      "contentHash": "d3fc4329ab0de7d6369a04a52a43cf2bc892d99de4f9880fe5941ec524a3121a",
+      "contentHash": "b5eecffac0a1f21717db7b5507577a21d58334878ee24836e1bc8750a56e392f",
       "recordIds": [
         "manual-26.9-1",
         "manual-26.9-2",
@@ -2946,7 +2946,7 @@
       "title": "Обновление 26.10. Там чудеса, там крейсер бродит…",
       "publishedAt": "2026-09-29T09:00:44.000Z",
       "sourceKind": "portal",
-      "contentHash": "a7af63bd2b3de45f964f47a0614c6debcad6986203a0ea0015cc4020a99acba3",
+      "contentHash": "ce633300eafcfed1a262532e2dd8d651ea715c864aa864ebe907786aca34de45",
       "recordIds": [
         "fe93b14916f8d0f2",
         "4df434a2befd2998",
@@ -3022,7 +3022,7 @@
       "title": "Закрытое тестирование 26.11 — изменения тестовых кораблей",
       "publishedAt": "2026-10-23T12:00:00.000Z",
       "sourceKind": "blog",
-      "contentHash": "df257fd13df63ea484cf6dff81acd90e143046931cdd2999669d4bc961f68d47",
+      "contentHash": "958dc34c2b0eb9f0a6acf9e6b8d744ce381e1cfb0e400b7a91a49d4b42473640",
       "recordIds": [
         "1a9ca4a2aa8a790f",
         "0b4aa055f21a9d6e",
@@ -3060,7 +3060,7 @@
       "title": "Обновление 26.11. Странности в Спейд-Сити…",
       "publishedAt": "2026-10-27T09:00:00.000Z",
       "sourceKind": "portal",
-      "contentHash": "27c395a9a3a3733625653d4a75923427717d2dba217a8ed588f97c0878e4334d",
+      "contentHash": "49cdc2743f329388aff06dd73ef452cc365b338cc419e086a9e8e011ede4edcf",
       "recordIds": [
         "5de292121ba86bfa",
         "79ec0599225ee9d9",
