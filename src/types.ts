@@ -52,12 +52,14 @@ export interface RawBalanceRow {
 
 export interface SiteConfig {
   currentVersion: string;
+  latestReleaseNotesVersion?: string;
   lastUpdated?: string;
 }
 
 export interface BuildMeta {
   generatedAt: string;
   currentVersion: string;
+  latestReleaseNotesVersion?: string;
   lastUpdated?: string;
   recordCount: number;
   categoryCounts: Record<ChangeCategory, number>;

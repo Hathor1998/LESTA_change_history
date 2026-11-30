@@ -70,6 +70,7 @@ body { margin: 0; color: var(--text); font-family: "Avenir Next", "Segoe UI", "P
 .meta-card { padding: 12px 16px; border: 1px solid var(--line); border-radius: 17px; background: var(--surface); }
 .meta-card span { display: block; font-size: 12px; color: var(--muted); margin-bottom: 6px; }
 .meta-card strong { display: block; font-size: 14px; font-weight: 600; overflow-wrap: anywhere; }
+.meta-card-detail { display: block; margin-top: 4px; font-size: 12px; color: var(--muted); }
 .site-footer { color: var(--muted); padding: 24px 16px calc(var(--dock-clearance) + env(safe-area-inset-bottom)); text-align: center; font-size: 13px; }
 .site-footer span { display: block; margin-top: 6px; }
 

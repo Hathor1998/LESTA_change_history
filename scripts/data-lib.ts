@@ -351,6 +351,9 @@ export function validateSiteConfig(config: SiteConfig): void {
   if (!config.currentVersion?.trim()) {
     fail('Site config must include a non-empty currentVersion.');
   }
+  if (config.latestReleaseNotesVersion !== undefined && !/^\d{2}\.\d{1,2}$/.test(config.latestReleaseNotesVersion)) {
+    fail('latestReleaseNotesVersion must be an explicit game version.');
+  }
 }
 
 export async function writeSiteConfig(config: SiteConfig): Promise<void> {
@@ -397,6 +400,7 @@ export function buildGeneratedData(records: BalanceChange[], siteConfig: SiteCon
     meta: {
       generatedAt: new Date().toISOString(),
       currentVersion: siteConfig.currentVersion,
+      latestReleaseNotesVersion: siteConfig.latestReleaseNotesVersion,
       lastUpdated: siteConfig.lastUpdated,
       recordCount: records.length,
       categoryCounts,

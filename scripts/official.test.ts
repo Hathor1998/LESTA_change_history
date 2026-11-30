@@ -33,6 +33,26 @@ import { mergeReviewedNga, verifyOfficial } from './import-nga.ts';
 import {parseReviewedBlog698,parseReviewedRelease2610,parseReviewedPublicTest2611,mergeReviewed2610} from './reviewed-2610.ts';
 import { parseReviewedBlog699 } from './reviewed-699.ts';
 import { parseReviewed2612Blog } from './reviewed-2612.ts';
+import { reviewedRelease2612 } from './reviewed-release-2612.ts';
+import { buildGeneratedData } from './data-lib.ts';
+
+test('26.12 release notes retain Daisen parameters and do not advance the server version', async () => {
+  const { records, announcement, version } = reviewedRelease2612();
+  const daisen = records.filter(r => r.targetName === '大山');
+  assert.deepEqual(daisen.map(r => [r.oldValue, r.newValue, r.trend]), [
+    ['3 次', '4 次', 'buff'],
+    ['侦察机', '高精度侦察机；射程加成不变，主炮最大散布降低10%', 'buff'],
+  ]);
+  assert.equal(records.find(r => r.targetName === 'Saldıray')?.shipStatus, 'unknown');
+  assert.ok(records.every(r => r.announcementId === announcement.id && r.version === version));
+  const blog = parseReviewed2612Blog('701', await readFile('scripts/fixtures/blog-701.html', 'utf8'));
+  const result = mergeReviewed2610(blog, records);
+  assert.equal(result.added.length, 7);
+  assert.equal(mergeReviewed2610(result.records, records).added.length, 0);
+  const { meta } = buildGeneratedData([], { currentVersion: '26.11', latestReleaseNotesVersion: version });
+  assert.equal(meta.currentVersion, '26.11');
+  assert.equal(meta.latestReleaseNotesVersion, '26.12');
+});
 
 test('26.12 reviewed blogs retain parameter reversals and scope follow-ups to their ship', async () => {
   const earlier = await readFile('scripts/fixtures/blog-700.html', 'utf8');

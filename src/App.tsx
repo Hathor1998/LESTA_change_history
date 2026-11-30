@@ -16,8 +16,8 @@ const categories = [
   { value: 'misc', label: '其他改动', icon: Wrench },
 ] as const;
 
-function MetaCard({ title, value }: { title: string; value: string }) {
-  return <div className="meta-card"><span>{title}</span><strong>{value}</strong></div>;
+function MetaCard({ title, value, detail }: { title: string; value: string; detail?: string }) {
+  return <div className="meta-card"><span>{title}</span><strong>{value}</strong>{detail && <small className="meta-card-detail">{detail}</small>}</div>;
 }
 
 export default function App() {
@@ -70,7 +70,10 @@ export default function App() {
           <div className="header-actions"><AppearanceControl /><button className="icon-button" aria-label={compact ? '展开页头' : '折叠页头'} aria-expanded={!compact} onClick={() => {manualExpanded.current = compact; setCompact(!compact);}}><ChevronDown size={20} className={compact ? '' : 'rotate-180'} /></button></div>
         </div>
         <div className="meta-grid">
-          <MetaCard title="当前版本" value={meta.currentVersion} />
+          <MetaCard title="当前版本" value={meta.currentVersion} detail={
+            meta.latestReleaseNotesVersion && meta.latestReleaseNotesVersion.localeCompare(meta.currentVersion, undefined, { numeric: true }) > 0
+              ? `最新正式公告：${meta.latestReleaseNotesVersion}` : undefined
+          } />
           <MetaCard title="公告档案" value={`${meta.officialData?.announcementCount ?? 0} 篇 · ${meta.recordCount} 条记录`} />
           <MetaCard title="数据生成" value={new Date(meta.generatedAt).toLocaleString('zh-CN', { hour12: false })} />
           <MetaCard title="最近维护" value={meta.lastUpdated || '未设置'} />

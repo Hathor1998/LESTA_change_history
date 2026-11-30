@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "source": "korabli-multi-source",
-  "syncedAt": "2026-11-30T16:24:02.259Z",
+  "syncedAt": "2026-11-30T16:38:44.742Z",
   "rangeStart": "2024-08-16T18:05:27.281Z",
-  "rangeEnd": "2026-11-30T16:24:02.259Z",
+  "rangeEnd": "2026-11-30T16:38:44.742Z",
   "announcements": [
     {
       "id": "693",
@@ -3113,6 +3113,23 @@
         "39b26d4a12399883"
       ],
       "parserVersion": 3
+    },
+    {
+      "id": "support-33375-2612",
+      "url": "https://lesta.ru/support/ru/products/mk/article/33375/",
+      "title": "Изменения и исправления в обновлении 26.12",
+      "sourceKind": "portal",
+      "publishedAt": "",
+      "contentHash": "e33e6cff7e63d688cb233780aa046e4c341167082902548a62146142e72e05c1",
+      "recordIds": [
+        "95abc02b2aa23f30",
+        "44a7ae84b695f266",
+        "e81cc0d5ce1a24a7",
+        "d896b1d020cc6f7e",
+        "e90514cc2d27b7a6",
+        "59231b634f93169b",
+        "10ea4d27cb8f94bd"
+      ]
     }
   ],
   "records": [
@@ -46926,6 +46943,232 @@
           "announcementId": "701",
           "url": "https://blog.korabli.su/blog/701",
           "originalText": "Характеристики «Дымогенератора» теперь аналогичны «Дымогенератору» VII Mahan"
+        }
+      ]
+    },
+    {
+      "category": "ship",
+      "targetName": "大山",
+      "nation": "日本",
+      "tier": "9",
+      "type": "战列舰",
+      "shipStatus": "released",
+      "tags": "released-ship",
+      "entityId": "3729733328",
+      "id": "95abc02b2aa23f30",
+      "canonicalName": "大山",
+      "previousNames": "",
+      "attribute": "维修小组-可用次数",
+      "oldValue": "3 次",
+      "newValue": "4 次",
+      "trend": "buff",
+      "version": "26.12",
+      "announcementId": "support-33375-2612",
+      "sourceUrl": "https://lesta.ru/support/ru/products/mk/article/33375/",
+      "publishedAt": "",
+      "originalText": "увеличено c 3 до 4",
+      "sourceSheet": "reviewed support 26.12",
+      "notes": "Lesta支持中心26.12正式修正清单。按公告记录；上线时间以官方切服通知为准。\n官方公告：https://lesta.ru/support/ru/products/mk/article/33375/",
+      "analysisRule": "reviewed-support-2612",
+      "analysisConfidence": "high",
+      "sources": [
+        {
+          "announcementId": "support-33375-2612",
+          "url": "https://lesta.ru/support/ru/products/mk/article/33375/",
+          "originalText": "увеличено c 3 до 4"
+        }
+      ]
+    },
+    {
+      "category": "ship",
+      "targetName": "大山",
+      "nation": "日本",
+      "tier": "9",
+      "type": "战列舰",
+      "shipStatus": "released",
+      "tags": "released-ship",
+      "entityId": "3729733328",
+      "id": "44a7ae84b695f266",
+      "canonicalName": "大山",
+      "previousNames": "",
+      "attribute": "侦察机消耗品",
+      "oldValue": "侦察机",
+      "newValue": "高精度侦察机；射程加成不变，主炮最大散布降低10%",
+      "trend": "buff",
+      "version": "26.12",
+      "announcementId": "support-33375-2612",
+      "sourceUrl": "https://lesta.ru/support/ru/products/mk/article/33375/",
+      "publishedAt": "",
+      "originalText": "–10% к максимальному рассеиванию",
+      "sourceSheet": "reviewed support 26.12",
+      "notes": "Lesta支持中心26.12正式修正清单。按公告记录；上线时间以官方切服通知为准。\n官方公告：https://lesta.ru/support/ru/products/mk/article/33375/",
+      "analysisRule": "reviewed-support-2612",
+      "analysisConfidence": "high",
+      "sources": [
+        {
+          "announcementId": "support-33375-2612",
+          "url": "https://lesta.ru/support/ru/products/mk/article/33375/",
+          "originalText": "–10% к максимальному рассеиванию"
+        }
+      ]
+    },
+    {
+      "category": "ship",
+      "targetName": "Saldıray",
+      "nation": "欧洲",
+      "tier": "8",
+      "type": "潜艇",
+      "shipStatus": "unknown",
+      "tags": "",
+      "id": "e81cc0d5ce1a24a7",
+      "canonicalName": "Saldıray",
+      "previousNames": "",
+      "attribute": "烟幕弹生效延迟",
+      "oldValue": "生效延迟",
+      "newValue": "修复异常延迟",
+      "trend": "adjustment",
+      "version": "26.12",
+      "announcementId": "support-33375-2612",
+      "sourceUrl": "https://lesta.ru/support/ru/products/mk/article/33375/",
+      "publishedAt": "",
+      "originalText": "дымовые снаряды Saldıray",
+      "sourceSheet": "reviewed support 26.12",
+      "notes": "Lesta支持中心26.12正式修正清单。按公告记录；上线时间以官方切服通知为准。\n官方公告：https://lesta.ru/support/ru/products/mk/article/33375/",
+      "analysisRule": "reviewed-support-2612",
+      "analysisConfidence": "high",
+      "sources": [
+        {
+          "announcementId": "support-33375-2612",
+          "url": "https://lesta.ru/support/ru/products/mk/article/33375/",
+          "originalText": "дымовые снаряды Saldıray"
+        }
+      ]
+    },
+    {
+      "category": "mechanic",
+      "nation": "",
+      "tier": "",
+      "type": "",
+      "shipStatus": "unknown",
+      "tags": "",
+      "targetName": "战斗准备",
+      "id": "d896b1d020cc6f7e",
+      "canonicalName": "战斗准备",
+      "previousNames": "",
+      "attribute": "匹配完成后的港口倒计时",
+      "oldValue": "—",
+      "newValue": "5 秒",
+      "trend": "adjustment",
+      "version": "26.12",
+      "announcementId": "support-33375-2612",
+      "sourceUrl": "https://lesta.ru/support/ru/products/mk/article/33375/",
+      "publishedAt": "",
+      "originalText": "пятисекундный таймер",
+      "sourceSheet": "reviewed support 26.12",
+      "notes": "Lesta支持中心26.12正式修正清单。按公告记录；上线时间以官方切服通知为准。\n官方公告：https://lesta.ru/support/ru/products/mk/article/33375/",
+      "analysisRule": "reviewed-support-2612",
+      "analysisConfidence": "high",
+      "sources": [
+        {
+          "announcementId": "support-33375-2612",
+          "url": "https://lesta.ru/support/ru/products/mk/article/33375/",
+          "originalText": "пятисекундный таймер"
+        }
+      ]
+    },
+    {
+      "category": "mechanic",
+      "nation": "",
+      "tier": "",
+      "type": "",
+      "shipStatus": "unknown",
+      "tags": "",
+      "targetName": "舰船射击",
+      "id": "e90514cc2d27b7a6",
+      "canonicalName": "舰船射击",
+      "previousNames": "",
+      "attribute": "松开鼠标左键后继续射击",
+      "oldValue": "可能意外持续射击",
+      "newValue": "修复异常",
+      "trend": "adjustment",
+      "version": "26.12",
+      "announcementId": "support-33375-2612",
+      "sourceUrl": "https://lesta.ru/support/ru/products/mk/article/33375/",
+      "publishedAt": "",
+      "originalText": "продолжать стрельбу",
+      "sourceSheet": "reviewed support 26.12",
+      "notes": "Lesta支持中心26.12正式修正清单。按公告记录；上线时间以官方切服通知为准。\n官方公告：https://lesta.ru/support/ru/products/mk/article/33375/",
+      "analysisRule": "reviewed-support-2612",
+      "analysisConfidence": "high",
+      "sources": [
+        {
+          "announcementId": "support-33375-2612",
+          "url": "https://lesta.ru/support/ru/products/mk/article/33375/",
+          "originalText": "продолжать стрельбу"
+        }
+      ]
+    },
+    {
+      "category": "mechanic",
+      "nation": "",
+      "tier": "",
+      "type": "",
+      "shipStatus": "unknown",
+      "tags": "",
+      "targetName": "战斗匹配",
+      "id": "59231b634f93169b",
+      "canonicalName": "战斗匹配",
+      "previousNames": "",
+      "attribute": "非满编队伍的天气限制",
+      "oldValue": "—",
+      "newValue": "不再匹配到限制视野和可见性的天气",
+      "trend": "adjustment",
+      "version": "26.12",
+      "announcementId": "support-33375-2612",
+      "sourceUrl": "https://lesta.ru/support/ru/products/mk/article/33375/",
+      "publishedAt": "",
+      "originalText": "Неполные команды",
+      "sourceSheet": "reviewed support 26.12",
+      "notes": "Lesta支持中心26.12正式修正清单。按公告记录；上线时间以官方切服通知为准。\n官方公告：https://lesta.ru/support/ru/products/mk/article/33375/",
+      "analysisRule": "reviewed-support-2612",
+      "analysisConfidence": "high",
+      "sources": [
+        {
+          "announcementId": "support-33375-2612",
+          "url": "https://lesta.ru/support/ru/products/mk/article/33375/",
+          "originalText": "Неполные команды"
+        }
+      ]
+    },
+    {
+      "category": "mechanic",
+      "nation": "",
+      "tier": "",
+      "type": "",
+      "shipStatus": "unknown",
+      "tags": "",
+      "targetName": "战斗地图",
+      "id": "10ea4d27cb8f94bd",
+      "canonicalName": "战斗地图",
+      "previousNames": "",
+      "attribute": "锦标赛及闪击战的控制点",
+      "oldValue": "—",
+      "newValue": "调整环礁、冰岛、山脉、阿尔法坠毁区和北方水域的指定模式控制点",
+      "trend": "adjustment",
+      "version": "26.12",
+      "announcementId": "support-33375-2612",
+      "sourceUrl": "https://lesta.ru/support/ru/products/mk/article/33375/",
+      "publishedAt": "",
+      "originalText": "обновлены контрольные точки",
+      "sourceSheet": "reviewed support 26.12",
+      "notes": "Lesta支持中心26.12正式修正清单。按公告记录；上线时间以官方切服通知为准。\n官方公告：https://lesta.ru/support/ru/products/mk/article/33375/",
+      "analysisRule": "reviewed-support-2612",
+      "analysisConfidence": "high",
+      "sources": [
+        {
+          "announcementId": "support-33375-2612",
+          "url": "https://lesta.ru/support/ru/products/mk/article/33375/",
+          "originalText": "обновлены контрольные точки"
         }
       ]
     }

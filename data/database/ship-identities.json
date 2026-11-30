@@ -12,6 +12,16 @@
     "releaseEvidence": []
   },
   {
+    "shipId": "2551a191642a26b3",
+    "name": "大山",
+    "originalNames": [],
+    "searchAliases": [],
+    "currentShipStatus": "released",
+    "releaseEvidence": [
+      "https://korabli.su/ru/news/game-updates/update-26-9-mk-birthday/"
+    ]
+  },
+  {
     "shipId": "9b9d4b460692c728",
     "name": "狂战士",
     "originalNames": [
@@ -68,6 +78,19 @@
     ],
     "searchAliases": [
       "Riddare"
+    ],
+    "currentShipStatus": "test",
+    "releaseEvidence": []
+  },
+  {
+    "shipId": "32198f17d8cfd010",
+    "name": "进攻之月",
+    "originalNames": [
+      "Saldıray"
+    ],
+    "searchAliases": [
+      "萨尔迪雷",
+      "Saldıray"
     ],
     "currentShipStatus": "test",
     "releaseEvidence": []
@@ -495,16 +518,6 @@
   {
     "shipId": "1735da64ef06ed5f",
     "name": "大和",
-    "originalNames": [],
-    "searchAliases": [],
-    "currentShipStatus": "released",
-    "releaseEvidence": [
-      "https://korabli.su/ru/news/game-updates/update-26-9-mk-birthday/"
-    ]
-  },
-  {
-    "shipId": "2551a191642a26b3",
-    "name": "大山",
     "originalNames": [],
     "searchAliases": [],
     "currentShipStatus": "released",
@@ -1998,19 +2011,6 @@
     ],
     "searchAliases": [
       "Ludendorff"
-    ],
-    "currentShipStatus": "test",
-    "releaseEvidence": []
-  },
-  {
-    "shipId": "32198f17d8cfd010",
-    "name": "进攻之月",
-    "originalNames": [
-      "Saldıray"
-    ],
-    "searchAliases": [
-      "萨尔迪雷",
-      "Saldıray"
     ],
     "currentShipStatus": "test",
     "releaseEvidence": []

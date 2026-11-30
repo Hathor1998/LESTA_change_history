@@ -615,6 +615,7 @@ export default function DataManageView({ data, meta }: DataManageViewProps) {
       'site.json',
       `${JSON.stringify({
         currentVersion: siteConfig.currentVersion.trim(),
+        latestReleaseNotesVersion: meta.latestReleaseNotesVersion,
         lastUpdated: siteConfig.lastUpdated?.trim() || undefined,
       }, null, 2)}\n`,
       'application/json;charset=utf-8',

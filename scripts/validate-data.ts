@@ -19,7 +19,7 @@ async function validateOfficialDatabase(): Promise<OfficialBalanceDatabase> {
   const announcements = new Map(database.announcements.map(a => [a.id, a]));
   if (announcements.size !== database.announcements.length) throw new Error('Duplicate announcement ids.');
   database.records.forEach((record) => {
-    if (!record.id || (!record.sourceUrl.startsWith('https://blog.korabli.su/blog/') && !record.sourceUrl.startsWith('https://korabli.su/ru/news/game-updates/') && !record.sourceUrl.startsWith('https://korabli.su/ru/news/public-test/') && !record.sourceUrl.startsWith('manual://user-provided/'))) {
+    if (!record.id || (!record.sourceUrl.startsWith('https://blog.korabli.su/blog/') && !record.sourceUrl.startsWith('https://korabli.su/ru/news/game-updates/') && !record.sourceUrl.startsWith('https://korabli.su/ru/news/public-test/') && !/^https:\/\/lesta\.ru\/support\/ru\/products\/mk\/article\/\d+\/$/.test(record.sourceUrl) && !record.sourceUrl.startsWith('manual://user-provided/'))) {
       throw new Error(`Official database contains an invalid record source: ${record.id || '(missing id)'}.`);
     }
     if (ids.has(record.id)) throw new Error(`Official database contains duplicate record id ${record.id}.`);
