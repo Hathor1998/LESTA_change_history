@@ -8,6 +8,7 @@ import { writeCategoryRows, readSiteConfig, writeSiteConfig } from './data-lib.t
 import { parseOfficial, clean, digest, type Article, type ParseIssue } from './official-parser.ts';
 import { parseReviewedBlog699 } from './reviewed-699.ts';
 import { parseReviewedRelease2611 } from './reviewed-release-2611.ts';
+import { parseReviewed2612Blog } from './reviewed-2612.ts';
 import { reviewedTranslations } from './official-vocabulary.ts';
 import { reconcile } from './reconcile-official.ts';
 import { coverage } from './coverage.ts';
@@ -128,7 +129,8 @@ async function main() {
     const url=article.sourceKind==='portal'?`${article.url}?pjax=1&consumer=pc-browser`:article.url;
     const html=replay ? await readFile(path.join(replayDir,'snapshots',`${article.id}.html`),'utf8') : await fetchText(url);
     const reviewed = article.id === '699' ? parseReviewedBlog699(html)
-      : article.id === 'portal-16888' ? parseReviewedRelease2611(html) : undefined;
+      : article.id === 'portal-16888' ? parseReviewedRelease2611(html)
+      : article.id === '700' || article.id === '701' ? parseReviewed2612Blog(article.id, html) : undefined;
     const parsed = reviewed ? { records: reviewed, issues: [] as ParseIssue[],
       announcement: { ...article, contentHash: digest(html), recordIds: reviewed.map(r => r.id) } }
       : parseOfficial(article,html,baseline,translations);

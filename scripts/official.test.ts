@@ -32,6 +32,24 @@ import { reviewedNgaRecords } from './nga-47645187.ts';
 import { mergeReviewedNga, verifyOfficial } from './import-nga.ts';
 import {parseReviewedBlog698,parseReviewedRelease2610,parseReviewedPublicTest2611,mergeReviewed2610} from './reviewed-2610.ts';
 import { parseReviewedBlog699 } from './reviewed-699.ts';
+import { parseReviewed2612Blog } from './reviewed-2612.ts';
+
+test('26.12 reviewed blogs retain parameter reversals and scope follow-ups to their ship', async () => {
+  const earlier = await readFile('scripts/fixtures/blog-700.html', 'utf8');
+  const later = await readFile('scripts/fixtures/blog-701.html', 'utf8');
+  const a = parseReviewed2612Blog('700', earlier), b = parseReviewed2612Blog('701', later);
+  assert.equal(a.length, 14);
+  assert.equal(b.length, 9);
+  assert.equal(a.find(r => r.targetName === 'Моонзунд')?.oldValue, '17.5 秒');
+  assert.deepEqual(a.filter(r => r.attribute === '对海被发现距离').map(r => r.targetName), ['Jarl', 'Vestfold']);
+  assert.equal(b.filter(r => r.targetName === 'Mahan').length, 0);
+  assert.deepEqual(b.filter(r => r.targetName === "Бородино '04").map(r => [r.oldValue, r.newValue]), [['90 秒', '100 秒'], ['2.05', '1.9']]);
+  const existing = parseReviewedBlog699(await readFile('scripts/fixtures/blog-699.html', 'utf8'));
+  const merged = mergeReviewed2610(existing, [...a, ...b]);
+  assert.equal(merged.added.length, 23);
+  assert.equal(mergeReviewed2610(merged.records, [...a, ...b]).added.length, 0);
+  assert.throws(() => parseReviewed2612Blog('700', earlier.replace('с 17,5 до 18', 'с 17,5 до 19')), /wording changed/);
+});
 import { parseReviewedRelease2611 } from './reviewed-release-2611.ts';
 
 test('26.11 release keeps public test history and unknown submarine old distance', async () => {

@@ -1,6 +1,795 @@
 {
   "records": [
     {
+      "id": "79e86ad68774",
+      "category": "ship",
+      "targetName": "五月二十五日",
+      "canonicalName": "五月二十五日",
+      "previousNames": [],
+      "nation": "泛美",
+      "tier": "7",
+      "type": "巡洋舰",
+      "attribute": "发烟器参数",
+      "oldValue": "—",
+      "newValue": "与马汉的发烟器一致",
+      "version": "26.12",
+      "notes": "开发博客预告随26.12上线；最终生效与内容以正式公告为准。 公告仅说明对标对象，未给出具体新旧数值。 官方公告：https://blog.korabli.su/blog/701",
+      "trend": "adjustment",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 701",
+      "announcementId": "701",
+      "publishedAt": "2026-11-25T12:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/701",
+      "shipId": "7d534cba57e9a68e",
+      "originalNames": [
+        "25 de Mayo"
+      ],
+      "searchAliases": [
+        "25 de Mayo"
+      ],
+      "currentShipStatus": "test",
+      "name": "五月二十五日",
+      "releaseEvidence": []
+    },
+    {
+      "id": "daf5d8e4b1c1",
+      "category": "ship",
+      "targetName": "五月二十五日",
+      "canonicalName": "五月二十五日",
+      "previousNames": [],
+      "nation": "泛美",
+      "tier": "7",
+      "type": "巡洋舰",
+      "attribute": "炮廓装甲带厚度",
+      "oldValue": "25 毫米",
+      "newValue": "30 毫米",
+      "version": "26.12",
+      "notes": "开发博客预告随26.12上线；最终生效与内容以正式公告为准。 官方公告：https://blog.korabli.su/blog/701",
+      "trend": "buff",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 701",
+      "announcementId": "701",
+      "publishedAt": "2026-11-25T12:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/701",
+      "shipId": "7d534cba57e9a68e",
+      "originalNames": [
+        "25 de Mayo"
+      ],
+      "searchAliases": [
+        "25 de Mayo"
+      ],
+      "currentShipStatus": "test",
+      "name": "五月二十五日",
+      "releaseEvidence": []
+    },
+    {
+      "id": "82f12ebdae42",
+      "category": "ship",
+      "targetName": "五月二十五日",
+      "canonicalName": "五月二十五日",
+      "previousNames": [],
+      "nation": "泛美",
+      "tier": "7",
+      "type": "巡洋舰",
+      "attribute": "主炮装填时间",
+      "oldValue": "10 秒",
+      "newValue": "9.5 秒",
+      "version": "26.12",
+      "notes": "开发博客预告随26.12上线；最终生效与内容以正式公告为准。 官方公告：https://blog.korabli.su/blog/701",
+      "trend": "buff",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 701",
+      "announcementId": "701",
+      "publishedAt": "2026-11-25T12:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/701",
+      "shipId": "7d534cba57e9a68e",
+      "originalNames": [
+        "25 de Mayo"
+      ],
+      "searchAliases": [
+        "25 de Mayo"
+      ],
+      "currentShipStatus": "test",
+      "name": "五月二十五日",
+      "releaseEvidence": []
+    },
+    {
+      "id": "5ad6c69b027e",
+      "category": "ship",
+      "targetName": "狂战士",
+      "canonicalName": "狂战士",
+      "previousNames": [],
+      "nation": "欧洲",
+      "tier": "7",
+      "type": "巡洋舰",
+      "attribute": "主炮装填时间",
+      "oldValue": "8.5 秒",
+      "newValue": "7 秒",
+      "version": "26.12",
+      "notes": "开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 官方公告：https://blog.korabli.su/blog/700",
+      "trend": "buff",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 700",
+      "announcementId": "700",
+      "publishedAt": "2026-11-12T09:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/700",
+      "shipId": "9b9d4b460692c728",
+      "originalNames": [
+        "Bärsärk"
+      ],
+      "searchAliases": [
+        "Bärsärk"
+      ],
+      "currentShipStatus": "test",
+      "name": "狂战士",
+      "releaseEvidence": []
+    },
+    {
+      "id": "5831b49bbf21",
+      "category": "ship",
+      "targetName": "伯爵",
+      "canonicalName": "伯爵",
+      "previousNames": [],
+      "nation": "欧洲",
+      "tier": "8",
+      "type": "巡洋舰",
+      "attribute": "对海被发现距离",
+      "oldValue": "13.1 千米",
+      "newValue": "13.5 千米",
+      "version": "26.12",
+      "notes": "开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 其他类型的被发现距离也相应增加，公告未提供具体值。 官方公告：https://blog.korabli.su/blog/700",
+      "trend": "nerf",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 700",
+      "announcementId": "700",
+      "publishedAt": "2026-11-12T09:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/700",
+      "shipId": "2f8dacf7bd74e100",
+      "originalNames": [
+        "Jarl"
+      ],
+      "searchAliases": [
+        "Jarl"
+      ],
+      "currentShipStatus": "test",
+      "name": "伯爵",
+      "releaseEvidence": []
+    },
+    {
+      "id": "6d6779c3541a",
+      "category": "ship",
+      "targetName": "伯爵",
+      "canonicalName": "伯爵",
+      "previousNames": [],
+      "nation": "欧洲",
+      "tier": "8",
+      "type": "巡洋舰",
+      "attribute": "主炮装填时间",
+      "oldValue": "12.5 秒",
+      "newValue": "12.8 秒",
+      "version": "26.12",
+      "notes": "开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 官方公告：https://blog.korabli.su/blog/700",
+      "trend": "nerf",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 700",
+      "announcementId": "700",
+      "publishedAt": "2026-11-12T09:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/700",
+      "shipId": "2f8dacf7bd74e100",
+      "originalNames": [
+        "Jarl"
+      ],
+      "searchAliases": [
+        "Jarl"
+      ],
+      "currentShipStatus": "test",
+      "name": "伯爵",
+      "releaseEvidence": []
+    },
+    {
+      "id": "f8c44f547a88",
+      "category": "ship",
+      "targetName": "拉罗谢尔",
+      "canonicalName": "拉罗谢尔",
+      "previousNames": [],
+      "nation": "法国",
+      "tier": "11",
+      "type": "巡洋舰",
+      "attribute": "主炮塔受损故障修复",
+      "oldValue": "过于频繁地失效",
+      "newValue": "修复异常",
+      "version": "26.12",
+      "notes": "开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 公告列为故障修复，未给出概率。 官方公告：https://blog.korabli.su/blog/700",
+      "trend": "adjustment",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 700",
+      "announcementId": "700",
+      "publishedAt": "2026-11-12T09:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/700",
+      "shipId": "8ece869683da1c7e",
+      "originalNames": [
+        "La Rochelle"
+      ],
+      "searchAliases": [
+        "La Rochelle"
+      ],
+      "currentShipStatus": "test",
+      "name": "拉罗谢尔",
+      "releaseEvidence": []
+    },
+    {
+      "id": "f592076b7664",
+      "category": "ship",
+      "targetName": "三笠1904",
+      "canonicalName": "三笠1904",
+      "previousNames": [],
+      "nation": "日本",
+      "tier": "3",
+      "type": "战列舰",
+      "attribute": "鱼雷防护",
+      "oldValue": "缺失",
+      "newValue": "9%",
+      "version": "26.12",
+      "notes": "开发博客预告随26.12上线；最终生效与内容以正式公告为准。 公告列为配置缺失修复。 官方公告：https://blog.korabli.su/blog/701",
+      "trend": "adjustment",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 701",
+      "announcementId": "701",
+      "publishedAt": "2026-11-25T12:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/701",
+      "shipId": "4e9c03dbb8872ba0",
+      "originalNames": [
+        "Mikasa '04"
+      ],
+      "searchAliases": [
+        "三笠 '04",
+        "Mikasa '04"
+      ],
+      "currentShipStatus": "test",
+      "name": "三笠1904",
+      "releaseEvidence": []
+    },
+    {
+      "id": "a323b1c6a512",
+      "category": "ship",
+      "targetName": "骑士",
+      "canonicalName": "骑士",
+      "previousNames": [],
+      "nation": "欧洲",
+      "tier": "5",
+      "type": "巡洋舰",
+      "attribute": "鱼雷发射管装填时间",
+      "oldValue": "100 秒",
+      "newValue": "120 秒",
+      "version": "26.12",
+      "notes": "开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 官方公告：https://blog.korabli.su/blog/700",
+      "trend": "nerf",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 700",
+      "announcementId": "700",
+      "publishedAt": "2026-11-12T09:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/700",
+      "shipId": "105435e1e047d9bc",
+      "originalNames": [
+        "Riddare"
+      ],
+      "searchAliases": [
+        "Riddare"
+      ],
+      "currentShipStatus": "test",
+      "name": "骑士",
+      "releaseEvidence": []
+    },
+    {
+      "id": "ef19bf0e14a1",
+      "category": "ship",
+      "targetName": "圣乔治奥",
+      "canonicalName": "圣乔治奥",
+      "previousNames": [],
+      "nation": "意大利",
+      "tier": "9",
+      "type": "战列舰",
+      "attribute": "主炮射程",
+      "oldValue": "19.3 千米",
+      "newValue": "19 千米",
+      "version": "26.12",
+      "notes": "开发博客预告随26.12上线；最终生效与内容以正式公告为准。 官方公告：https://blog.korabli.su/blog/701",
+      "trend": "nerf",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 701",
+      "announcementId": "701",
+      "publishedAt": "2026-11-25T12:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/701",
+      "shipId": "4ac349bafe9468c8",
+      "originalNames": [
+        "San Giorgio"
+      ],
+      "searchAliases": [
+        "圣乔治",
+        "San Giorgio"
+      ],
+      "currentShipStatus": "test",
+      "name": "圣乔治奥",
+      "releaseEvidence": []
+    },
+    {
+      "id": "b575c47d6c45",
+      "category": "ship",
+      "targetName": "先军",
+      "canonicalName": "先军",
+      "previousNames": [],
+      "nation": "泛亚",
+      "tier": "9",
+      "type": "战列舰",
+      "attribute": "维修小组-冷却时间",
+      "oldValue": "80 秒",
+      "newValue": "60 秒",
+      "version": "26.12",
+      "notes": "开发博客预告随26.12上线；最终生效与内容以正式公告为准。 官方公告：https://blog.korabli.su/blog/701",
+      "trend": "buff",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 701",
+      "announcementId": "701",
+      "publishedAt": "2026-11-25T12:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/701",
+      "shipId": "0544b10044fd827e",
+      "originalNames": [
+        "Songun"
+      ],
+      "searchAliases": [
+        "Songun"
+      ],
+      "currentShipStatus": "test",
+      "name": "先军",
+      "releaseEvidence": []
+    },
+    {
+      "id": "95522685b1c1",
+      "category": "ship",
+      "targetName": "三王冠",
+      "canonicalName": "三王冠",
+      "previousNames": [],
+      "nation": "欧洲",
+      "tier": "6",
+      "type": "巡洋舰",
+      "attribute": "第二座主炮塔向舰艏射界",
+      "oldValue": "—",
+      "newValue": "左右舷各扩大7度",
+      "version": "26.12",
+      "notes": "开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 官方公告：https://blog.korabli.su/blog/700",
+      "trend": "buff",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 700",
+      "announcementId": "700",
+      "publishedAt": "2026-11-12T09:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/700",
+      "shipId": "d5519c7258f9ecb7",
+      "originalNames": [
+        "Tre Kronor"
+      ],
+      "searchAliases": [
+        "Tre Kronor"
+      ],
+      "currentShipStatus": "test",
+      "name": "三王冠",
+      "releaseEvidence": []
+    },
+    {
+      "id": "43224c5721d9",
+      "category": "ship",
+      "targetName": "三王冠",
+      "canonicalName": "三王冠",
+      "previousNames": [],
+      "nation": "欧洲",
+      "tier": "6",
+      "type": "巡洋舰",
+      "attribute": "第三座主炮塔向舰艏射界",
+      "oldValue": "—",
+      "newValue": "左右舷各扩大13度",
+      "version": "26.12",
+      "notes": "开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 官方公告：https://blog.korabli.su/blog/700",
+      "trend": "buff",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 700",
+      "announcementId": "700",
+      "publishedAt": "2026-11-12T09:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/700",
+      "shipId": "d5519c7258f9ecb7",
+      "originalNames": [
+        "Tre Kronor"
+      ],
+      "searchAliases": [
+        "Tre Kronor"
+      ],
+      "currentShipStatus": "test",
+      "name": "三王冠",
+      "releaseEvidence": []
+    },
+    {
+      "id": "937df068e6aa",
+      "category": "ship",
+      "targetName": "三王冠",
+      "canonicalName": "三王冠",
+      "previousNames": [],
+      "nation": "欧洲",
+      "tier": "6",
+      "type": "巡洋舰",
+      "attribute": "主炮装填时间",
+      "oldValue": "8.5 秒",
+      "newValue": "8 秒",
+      "version": "26.12",
+      "notes": "开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 官方公告：https://blog.korabli.su/blog/700",
+      "trend": "buff",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 700",
+      "announcementId": "700",
+      "publishedAt": "2026-11-12T09:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/700",
+      "shipId": "d5519c7258f9ecb7",
+      "originalNames": [
+        "Tre Kronor"
+      ],
+      "searchAliases": [
+        "Tre Kronor"
+      ],
+      "currentShipStatus": "test",
+      "name": "三王冠",
+      "releaseEvidence": []
+    },
+    {
+      "id": "a14b76e9916e",
+      "category": "ship",
+      "targetName": "西福尔",
+      "canonicalName": "西福尔",
+      "previousNames": [],
+      "nation": "欧洲",
+      "tier": "9",
+      "type": "巡洋舰",
+      "attribute": "对海被发现距离",
+      "oldValue": "13.1 千米",
+      "newValue": "13.5 千米",
+      "version": "26.12",
+      "notes": "开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 其他类型的被发现距离也相应增加，公告未提供具体值。 官方公告：https://blog.korabli.su/blog/700",
+      "trend": "nerf",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 700",
+      "announcementId": "700",
+      "publishedAt": "2026-11-12T09:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/700",
+      "shipId": "00f8c4cf4b8e6046",
+      "originalNames": [
+        "Vestfold"
+      ],
+      "searchAliases": [
+        "韦斯特福尔",
+        "Vestfold"
+      ],
+      "currentShipStatus": "test",
+      "name": "西福尔",
+      "releaseEvidence": []
+    },
+    {
+      "id": "90bf25452305",
+      "category": "ship",
+      "targetName": "西福尔",
+      "canonicalName": "西福尔",
+      "previousNames": [],
+      "nation": "欧洲",
+      "tier": "9",
+      "type": "巡洋舰",
+      "attribute": "主炮装填时间",
+      "oldValue": "13.5 秒",
+      "newValue": "13.8 秒",
+      "version": "26.12",
+      "notes": "开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 官方公告：https://blog.korabli.su/blog/700",
+      "trend": "nerf",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 700",
+      "announcementId": "700",
+      "publishedAt": "2026-11-12T09:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/700",
+      "shipId": "00f8c4cf4b8e6046",
+      "originalNames": [
+        "Vestfold"
+      ],
+      "searchAliases": [
+        "韦斯特福尔",
+        "Vestfold"
+      ],
+      "currentShipStatus": "test",
+      "name": "西福尔",
+      "releaseEvidence": []
+    },
+    {
+      "id": "3abc02a0244f",
+      "category": "ship",
+      "targetName": "滑铁卢",
+      "canonicalName": "滑铁卢",
+      "previousNames": [],
+      "nation": "英国",
+      "tier": "11",
+      "type": "驱逐舰",
+      "attribute": "战斗引擎增压：可用次数",
+      "oldValue": "2 次",
+      "newValue": "3 次",
+      "version": "26.12",
+      "notes": "开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 官方公告：https://blog.korabli.su/blog/700",
+      "trend": "buff",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 700",
+      "announcementId": "700",
+      "publishedAt": "2026-11-12T09:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/700",
+      "shipId": "4251e26114a0a914",
+      "originalNames": [
+        "Waterloo"
+      ],
+      "searchAliases": [
+        "Waterloo"
+      ],
+      "currentShipStatus": "test",
+      "name": "滑铁卢",
+      "releaseEvidence": []
+    },
+    {
+      "id": "a0a88a05567d",
+      "category": "ship",
+      "targetName": "博罗季诺'04",
+      "canonicalName": "博罗季诺'04",
+      "previousNames": [],
+      "nation": "苏联",
+      "tier": "3",
+      "type": "战列舰",
+      "attribute": "鱼雷装填时间",
+      "oldValue": "90 秒",
+      "newValue": "100 秒",
+      "version": "26.12",
+      "notes": "开发博客预告随26.12上线；最终生效与内容以正式公告为准。 官方公告：https://blog.korabli.su/blog/701",
+      "trend": "nerf",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 701",
+      "announcementId": "701",
+      "publishedAt": "2026-11-25T12:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/701",
+      "shipId": "04a903b7f164ec7a",
+      "originalNames": [
+        "Бородино '04"
+      ],
+      "searchAliases": [
+        "博罗季诺 '04",
+        "Бородино '04"
+      ],
+      "currentShipStatus": "test",
+      "name": "博罗季诺'04",
+      "releaseEvidence": []
+    },
+    {
+      "id": "5afcc568f371",
+      "category": "ship",
+      "targetName": "博罗季诺'04",
+      "canonicalName": "博罗季诺'04",
+      "previousNames": [],
+      "nation": "苏联",
+      "tier": "3",
+      "type": "战列舰",
+      "attribute": "主炮炮弹弹着群系数",
+      "oldValue": "2.05",
+      "newValue": "1.9",
+      "version": "26.12",
+      "notes": "开发博客预告随26.12上线；最终生效与内容以正式公告为准。 官方公告：https://blog.korabli.su/blog/701",
+      "trend": "nerf",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 701",
+      "announcementId": "701",
+      "publishedAt": "2026-11-25T12:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/701",
+      "shipId": "04a903b7f164ec7a",
+      "originalNames": [
+        "Бородино '04"
+      ],
+      "searchAliases": [
+        "博罗季诺 '04",
+        "Бородино '04"
+      ],
+      "currentShipStatus": "test",
+      "name": "博罗季诺'04",
+      "releaseEvidence": []
+    },
+    {
+      "id": "5ede53482d47",
+      "category": "ship",
+      "targetName": "莫昂宗德",
+      "canonicalName": "莫昂宗德",
+      "previousNames": [],
+      "nation": "苏联",
+      "tier": "10",
+      "type": "巡洋舰",
+      "attribute": "主炮装填时间",
+      "oldValue": "17.5 秒",
+      "newValue": "18 秒",
+      "version": "26.12",
+      "notes": "开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 回调公告699的17.5秒。 官方公告：https://blog.korabli.su/blog/700",
+      "trend": "nerf",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 700",
+      "announcementId": "700",
+      "publishedAt": "2026-11-12T09:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/700",
+      "shipId": "04c4a88356355bfc",
+      "originalNames": [
+        "Моонзунд"
+      ],
+      "searchAliases": [
+        "蒙海峡",
+        "Моонзунд"
+      ],
+      "currentShipStatus": "test",
+      "name": "莫昂宗德",
+      "releaseEvidence": []
+    },
+    {
+      "id": "2c46320b2957",
+      "category": "ship",
+      "targetName": "突击",
+      "canonicalName": "突击",
+      "previousNames": [],
+      "nation": "苏联",
+      "tier": "10",
+      "type": "驱逐舰",
+      "attribute": "单枚鱼雷装填时间",
+      "oldValue": "30 秒",
+      "newValue": "35 秒",
+      "version": "26.12",
+      "notes": "开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 官方公告：https://blog.korabli.su/blog/700",
+      "trend": "nerf",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 700",
+      "announcementId": "700",
+      "publishedAt": "2026-11-12T09:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/700",
+      "shipId": "eedc9dffcb78a8c5",
+      "originalNames": [
+        "Ударный"
+      ],
+      "searchAliases": [
+        "Ударный"
+      ],
+      "currentShipStatus": "test",
+      "name": "突击",
+      "releaseEvidence": []
+    },
+    {
+      "id": "9a4108b4f30b",
+      "category": "ship",
+      "targetName": "突击",
+      "canonicalName": "突击",
+      "previousNames": [],
+      "nation": "苏联",
+      "tier": "10",
+      "type": "驱逐舰",
+      "attribute": "主炮装填时间",
+      "oldValue": "4.8 秒",
+      "newValue": "5.3 秒",
+      "version": "26.12",
+      "notes": "开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 官方公告：https://blog.korabli.su/blog/700",
+      "trend": "nerf",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 700",
+      "announcementId": "700",
+      "publishedAt": "2026-11-12T09:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/700",
+      "shipId": "eedc9dffcb78a8c5",
+      "originalNames": [
+        "Ударный"
+      ],
+      "searchAliases": [
+        "Ударный"
+      ],
+      "currentShipStatus": "test",
+      "name": "突击",
+      "releaseEvidence": []
+    },
+    {
+      "id": "dd4ef9575a51",
+      "category": "ship",
+      "targetName": "汉科",
+      "canonicalName": "汉科",
+      "previousNames": [],
+      "nation": "苏联",
+      "tier": "7",
+      "type": "巡洋舰",
+      "attribute": "主炮装填时间",
+      "oldValue": "8 秒",
+      "newValue": "8.5 秒",
+      "version": "26.12",
+      "notes": "开发博客预告随26.12上线；最终生效与内容以正式公告为准。 官方公告：https://blog.korabli.su/blog/701",
+      "trend": "nerf",
+      "shipStatus": "test",
+      "tags": [
+        "test-ship"
+      ],
+      "sourceSheet": "reviewed blog 701",
+      "announcementId": "701",
+      "publishedAt": "2026-11-25T12:00:00.000Z",
+      "sourceUrl": "https://blog.korabli.su/blog/701",
+      "shipId": "86ac7865b462fa72",
+      "originalNames": [
+        "Ханко"
+      ],
+      "searchAliases": [
+        "Ханко"
+      ],
+      "currentShipStatus": "test",
+      "name": "汉科",
+      "releaseEvidence": []
+    },
+    {
       "id": "8cd608b2d967",
       "category": "ship",
       "targetName": "五月二十五日",
@@ -48620,36 +49409,36 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-11-30T14:08:26.769Z",
-    "currentVersion": "26.10",
-    "lastUpdated": "2026-11-30",
-    "recordCount": 1430,
+    "generatedAt": "2026-11-30T16:24:15.346Z",
+    "currentVersion": "26.11",
+    "lastUpdated": "2026-12-01",
+    "recordCount": 1453,
     "categoryCounts": {
-      "ship": 1399,
+      "ship": 1422,
       "mechanic": 24,
       "misc": 7
     },
     "shipStatusCounts": {
-      "test": 754,
+      "test": 777,
       "released": 644,
       "unknown": 32
     },
     "tagCounts": {
-      "test-ship": 754,
+      "test-ship": 777,
       "released-ship": 644,
       "converted-from-test": 109
     },
     "trendCounts": {
-      "buff": 730,
-      "nerf": 343,
+      "buff": 738,
+      "nerf": 355,
       "neutral": 0,
-      "adjustment": 357
+      "adjustment": 360
     },
     "officialData": {
       "announcementCount": 148,
       "rangeStart": "2024-08-16T18:05:27.281Z",
-      "rangeEnd": "2026-11-30T14:07:49.197Z",
-      "syncedAt": "2026-11-30T14:07:49.197Z"
+      "rangeEnd": "2026-11-30T16:24:02.259Z",
+      "syncedAt": "2026-11-30T16:24:02.259Z"
     }
   }
 }

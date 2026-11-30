@@ -1398,3 +1398,26 @@ Isonzo	Isonzo		意大利	9	巡洋舰	新增全速发烟器：冷却时间	—	18
 Songun	Songun		泛亚	9	战列舰	战斗指令-每次主炮命中积累进度	5%	6%	26.11	26.11测试舰艇调整；公告注明随26.11版本在主服务器生效，不改变当前正式版本号。 官方公告：https://blog.korabli.su/blog/699	buff	test	test-ship	reviewed blog 699
 Songun	Songun		泛亚	9	战列舰	主炮装填时间	27 秒	25 秒	26.11	26.11测试舰艇调整；公告注明随26.11版本在主服务器生效，不改变当前正式版本号。 官方公告：https://blog.korabli.su/blog/699	buff	test	test-ship	reviewed blog 699
 25 de Mayo	25 de Mayo		泛美	7	巡洋舰	维修小组参数	—	与IX–X级巡洋舰的标准维修小组一致	26.11	26.11测试舰艇调整；公告注明随26.11版本在主服务器生效，不改变当前正式版本号。未列出旧参数及具体新数值，保留平调判定待进一步确认。 官方公告：https://blog.korabli.su/blog/699	adjustment	test	test-ship	reviewed blog 699
+Моонзунд	Моонзунд		苏联	10	巡洋舰	主炮装填时间	17.5 秒	18 秒	26.12	开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 回调公告699的17.5秒。 官方公告：https://blog.korabli.su/blog/700	nerf	test	test-ship	reviewed blog 700
+Waterloo	Waterloo		英国	11	驱逐舰	战斗引擎增压：可用次数	2 次	3 次	26.12	开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 官方公告：https://blog.korabli.su/blog/700	buff	test	test-ship	reviewed blog 700
+Riddare	Riddare		欧洲	5	巡洋舰	鱼雷发射管装填时间	100 秒	120 秒	26.12	开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 官方公告：https://blog.korabli.su/blog/700	nerf	test	test-ship	reviewed blog 700
+Tre Kronor	Tre Kronor		欧洲	6	巡洋舰	主炮装填时间	8.5 秒	8 秒	26.12	开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 官方公告：https://blog.korabli.su/blog/700	buff	test	test-ship	reviewed blog 700
+Tre Kronor	Tre Kronor		欧洲	6	巡洋舰	第二座主炮塔向舰艏射界	—	左右舷各扩大7度	26.12	开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 官方公告：https://blog.korabli.su/blog/700	buff	test	test-ship	reviewed blog 700
+Tre Kronor	Tre Kronor		欧洲	6	巡洋舰	第三座主炮塔向舰艏射界	—	左右舷各扩大13度	26.12	开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 官方公告：https://blog.korabli.su/blog/700	buff	test	test-ship	reviewed blog 700
+Bärsärk	Bärsärk		欧洲	7	巡洋舰	主炮装填时间	8.5 秒	7 秒	26.12	开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 官方公告：https://blog.korabli.su/blog/700	buff	test	test-ship	reviewed blog 700
+Jarl	Jarl		欧洲	8	巡洋舰	主炮装填时间	12.5 秒	12.8 秒	26.12	开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 官方公告：https://blog.korabli.su/blog/700	nerf	test	test-ship	reviewed blog 700
+Jarl	Jarl		欧洲	8	巡洋舰	对海被发现距离	13.1 千米	13.5 千米	26.12	开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 其他类型的被发现距离也相应增加，公告未提供具体值。 官方公告：https://blog.korabli.su/blog/700	nerf	test	test-ship	reviewed blog 700
+Vestfold	Vestfold		欧洲	9	巡洋舰	主炮装填时间	13.5 秒	13.8 秒	26.12	开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 官方公告：https://blog.korabli.su/blog/700	nerf	test	test-ship	reviewed blog 700
+Vestfold	Vestfold		欧洲	9	巡洋舰	对海被发现距离	13.1 千米	13.5 千米	26.12	开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 其他类型的被发现距离也相应增加，公告未提供具体值。 官方公告：https://blog.korabli.su/blog/700	nerf	test	test-ship	reviewed blog 700
+Ударный	Ударный		苏联	10	驱逐舰	单枚鱼雷装填时间	30 秒	35 秒	26.12	开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 官方公告：https://blog.korabli.su/blog/700	nerf	test	test-ship	reviewed blog 700
+Ударный	Ударный		苏联	10	驱逐舰	主炮装填时间	4.8 秒	5.3 秒	26.12	开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 官方公告：https://blog.korabli.su/blog/700	nerf	test	test-ship	reviewed blog 700
+La Rochelle	La Rochelle		法国	11	巡洋舰	主炮塔受损故障修复	过于频繁地失效	修复异常	26.12	开发博客归类为26.12封闭测试，正文注明11月12日在主服务器生效；不代表测试舰已正式开放获取。 公告列为故障修复，未给出概率。 官方公告：https://blog.korabli.su/blog/700	adjustment	test	test-ship	reviewed blog 700
+Mikasa '04	Mikasa '04		日本	3	战列舰	鱼雷防护	缺失	9%	26.12	开发博客预告随26.12上线；最终生效与内容以正式公告为准。 公告列为配置缺失修复。 官方公告：https://blog.korabli.su/blog/701	adjustment	test	test-ship	reviewed blog 701
+Бородино '04	Бородино '04		苏联	3	战列舰	鱼雷装填时间	90 秒	100 秒	26.12	开发博客预告随26.12上线；最终生效与内容以正式公告为准。 官方公告：https://blog.korabli.su/blog/701	nerf	test	test-ship	reviewed blog 701
+Бородино '04	Бородино '04		苏联	3	战列舰	主炮炮弹弹着群系数	2.05	1.9	26.12	开发博客预告随26.12上线；最终生效与内容以正式公告为准。 官方公告：https://blog.korabli.su/blog/701	nerf	test	test-ship	reviewed blog 701
+San Giorgio	San Giorgio		意大利	9	战列舰	主炮射程	19.3 千米	19 千米	26.12	开发博客预告随26.12上线；最终生效与内容以正式公告为准。 官方公告：https://blog.korabli.su/blog/701	nerf	test	test-ship	reviewed blog 701
+Songun	Songun		泛亚	9	战列舰	维修小组-冷却时间	80 秒	60 秒	26.12	开发博客预告随26.12上线；最终生效与内容以正式公告为准。 官方公告：https://blog.korabli.su/blog/701	buff	test	test-ship	reviewed blog 701
+Ханко	Ханко		苏联	7	巡洋舰	主炮装填时间	8 秒	8.5 秒	26.12	开发博客预告随26.12上线；最终生效与内容以正式公告为准。 官方公告：https://blog.korabli.su/blog/701	nerf	test	test-ship	reviewed blog 701
+25 de Mayo	25 de Mayo		泛美	7	巡洋舰	炮廓装甲带厚度	25 毫米	30 毫米	26.12	开发博客预告随26.12上线；最终生效与内容以正式公告为准。 官方公告：https://blog.korabli.su/blog/701	buff	test	test-ship	reviewed blog 701
+25 de Mayo	25 de Mayo		泛美	7	巡洋舰	主炮装填时间	10 秒	9.5 秒	26.12	开发博客预告随26.12上线；最终生效与内容以正式公告为准。 官方公告：https://blog.korabli.su/blog/701	buff	test	test-ship	reviewed blog 701
+25 de Mayo	25 de Mayo		泛美	7	巡洋舰	发烟器参数	—	与马汉的发烟器一致	26.12	开发博客预告随26.12上线；最终生效与内容以正式公告为准。 公告仅说明对标对象，未给出具体新旧数值。 官方公告：https://blog.korabli.su/blog/701	adjustment	test	test-ship	reviewed blog 701

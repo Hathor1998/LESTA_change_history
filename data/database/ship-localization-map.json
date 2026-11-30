@@ -1,4 +1,6 @@
 [
+  {"sourceNames":["Jarl"],"nation":"欧洲","tier":"8","type":"巡洋舰","localizationKey":"IDS_PWSC108"},
+  {"sourceNames":["Ударный"],"nation":"苏联","tier":"10","type":"驱逐舰","localizationKey":"IDS_PRSD510"},
   {"sourceNames":["Riddare"],"nation":"欧洲","tier":"5","type":"巡洋舰","localizationKey":"IDS_PWSC105"},
   {"sourceNames":["Tre Kronor"],"nation":"欧洲","tier":"6","type":"巡洋舰","localizationKey":"IDS_PWSC106"},
   {"sourceNames":["Bärsärk"],"nation":"欧洲","tier":"7","type":"巡洋舰","localizationKey":"IDS_PWSC107"},
