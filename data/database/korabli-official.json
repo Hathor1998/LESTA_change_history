@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "source": "korabli-multi-source",
-  "syncedAt": "2026-12-09T17:08:14.808Z",
+  "syncedAt": "2026-12-10T18:40:54.446Z",
   "rangeStart": "2024-08-16T18:05:27.281Z",
-  "rangeEnd": "2026-12-09T17:08:14.808Z",
+  "rangeEnd": "2026-12-10T18:40:54.446Z",
   "announcements": [
     {
       "id": "693",
@@ -2128,7 +2128,7 @@
       "title": "Обновление 26.9. Сюрпризы на день рождения",
       "publishedAt": "2026-09-01T09:00:00.000Z",
       "sourceKind": "portal",
-      "contentHash": "0e13a9880acd8d5488e1e39775fcc1b8daaafe62e024e15a69eed433b3402671",
+      "contentHash": "dad95825792652c627c5c5eb9a99ff459b3cba5f1c041c6bd7e9101ff941e9e0",
       "recordIds": [
         "manual-26.9-1",
         "manual-26.9-2",
@@ -2946,7 +2946,7 @@
       "title": "Обновление 26.10. Там чудеса, там крейсер бродит…",
       "publishedAt": "2026-09-29T09:00:44.000Z",
       "sourceKind": "portal",
-      "contentHash": "ce001a0a74092a4f1303de44aa45054bb991433fbb79c5d3813f0d44abc5387b",
+      "contentHash": "d48534c9df9179bbe0530a9556517a7e844e2fabdc60b6b5cb86eb169d6b62e5",
       "recordIds": [
         "fe93b14916f8d0f2",
         "4df434a2befd2998",
@@ -3022,7 +3022,7 @@
       "title": "Закрытое тестирование 26.11 — изменения тестовых кораблей",
       "publishedAt": "2026-10-23T12:00:00.000Z",
       "sourceKind": "blog",
-      "contentHash": "ba55fc4da05e67a6d76e2a053fb20c26f8d82dffbf43f02f8656da79eba8ae92",
+      "contentHash": "ccbb3b70e21adf3855d9c8066e2913766ea6ef8fb9f8d00f767d9cef0838f990",
       "recordIds": [
         "1a9ca4a2aa8a790f",
         "0b4aa055f21a9d6e",
@@ -3060,7 +3060,7 @@
       "title": "Обновление 26.11. Странности в Спейд-Сити…",
       "publishedAt": "2026-10-27T09:00:00.000Z",
       "sourceKind": "portal",
-      "contentHash": "cedf4aae584d5edb292195410b975cfb479f9984bdd29cfef955425b584c975f",
+      "contentHash": "1431f4fc955a6a394db971ccb558bc17fe6fe449a4c9cb1100376073fc19f402",
       "recordIds": [
         "5de292121ba86bfa",
         "79ec0599225ee9d9",
@@ -3075,7 +3075,7 @@
       "title": "Закрытое тестирование 26.12 — изменения тестовых кораблей",
       "publishedAt": "2026-11-12T09:00:00.000Z",
       "sourceKind": "blog",
-      "contentHash": "dee9ea95f3ec93d23de90d17c4cff40314438ce842382d2d9038b01790a929b9",
+      "contentHash": "05598717604bf6fb05a82c02dd38976564eed428ff4f4bde2a175115c35b6f33",
       "recordIds": [
         "c7bf8c2e1c7cf8b2",
         "e91408a99c657440",
@@ -3100,7 +3100,7 @@
       "title": "Обновление 26.12 — изменение кораблей",
       "publishedAt": "2026-11-25T12:00:00.000Z",
       "sourceKind": "blog",
-      "contentHash": "fc02181c49bedb83616f3346a7665ba07d16434d4c019ab99d7a2154e3c4b61f",
+      "contentHash": "b067c0e371a19c5bcb1d38dad4b117bb711aa13080bb79fd42708ea4adfb1af6",
       "recordIds": [
         "261abafddee02a15",
         "06f87fab92624263",
