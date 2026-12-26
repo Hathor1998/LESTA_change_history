@@ -49594,10 +49594,10 @@
     }
   ],
   "meta": {
-    "generatedAt": "2026-12-25T10:55:16.898Z",
+    "generatedAt": "2026-12-26T10:27:26.732Z",
     "currentVersion": "26.11",
     "latestReleaseNotesVersion": "26.12",
-    "lastUpdated": "2026-12-25",
+    "lastUpdated": "2026-12-26",
     "recordCount": 1460,
     "categoryCounts": {
       "ship": 1425,
@@ -49623,8 +49623,8 @@
     "officialData": {
       "announcementCount": 150,
       "rangeStart": "2024-08-16T18:05:27.281Z",
-      "rangeEnd": "2026-12-25T10:54:38.929Z",
-      "syncedAt": "2026-12-25T10:54:38.929Z"
+      "rangeEnd": "2026-12-26T10:26:13.217Z",
+      "syncedAt": "2026-12-26T10:26:13.217Z"
     }
   }
 }
